@@ -1,0 +1,15 @@
+html, body { background-color: #CECECE !important; color: #fff !important; }
+.swagger-ui .topbar { background-color: #CECECE !important; }
+.swagger-ui .info, .swagger-ui .scheme-container, .swagger-ui .opblock, .swagger-ui .opblock .opblock-summary { color: #fff !important; background-color: #CECECE !important; }
+.swagger-ui .opblock.opblock-get .opblock-summary { border-left: 3px solid #4caf50; }
+.swagger-ui .opblock.opblock-post .opblock-summary { border-left: 3px solid #2196f3; }
+.swagger-ui .parameter__name, .swagger-ui .responses__item { color: #fff !important; }
+.swagger-ui .try-out, .swagger-ui .execute, .swagger-ui .btn { background-color: #CECECE !important; color: #fff !important; }
+
+/* Additional tweaks to improve contrast */
+.swagger-ui .opblock-summary-method { color: #fff !important; }
+.swagger-ui .scheme-container .schemes, .swagger-ui .info .title { color: #fff !important; }
+.swagger-ui .opblock .opblock-summary-description { color: #ddd !important; }
+.swagger-ui .opblock-section-header { background-color: transparent !important; }
+.swagger-ui .responses-table td, .swagger-ui .responses-table th { color: #fff !important; }
+.swagger-ui .parameter__type, .swagger-ui .parameter__in { color: #ccc !important; }
